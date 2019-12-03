@@ -37,6 +37,8 @@ The message header is a single line that contains succinct description of the ch
 
 #### Message Body
 
+***
+
 * just as in subject use imperative, present tense: “change” not “changed” nor “changes”
 * includes motivation for the change and contrasts with previous behavior
 
@@ -44,6 +46,8 @@ The message header is a single line that contains succinct description of the ch
 [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
 #### Message Footer
+
+***
 
 Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
 
@@ -54,6 +58,8 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 * Features: [Delivers]
 
 #### Message Example
+
+***
 
 ```
 feat(models): setup database models
