@@ -14,6 +14,8 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
 
 #### Message Header
 
+***
+
 The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope **and a **subject**.
 
 ##### ```<type>``` This describes the kind of change that this commit is providing.
@@ -25,7 +27,7 @@ The message header is a single line that contains succinct description of the ch
 * refactor
 * test (when adding missing tests)
 * chore (maintain)
-##### ```<scope>``` Scope can be anything specifying place of the commit change. For example **events**, **kafka**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
+##### ```<scope>```Scope can be anything specifying place of the commit change. For example **events**, **kafka**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
 
 ##### ```<subject>``` This is a very short description of the change.
 
