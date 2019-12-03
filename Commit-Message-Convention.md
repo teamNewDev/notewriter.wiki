@@ -51,7 +51,8 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 
 #### Message Example
 
-```feat(models): setup database models
+```
+feat(models): setup database models
 - add model file for the rating table
 - add model file for the average rating table
 [Delivers #166172464]
