@@ -8,6 +8,7 @@ Any line of the commit message cannot be longer than **100 characters**! This al
 <body>
 <BLANK LINE>
 <footer>
+```
 
 These rules are adopted from [the AngularJS commit convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
 
