@@ -1,10 +1,10 @@
-# Branch Naming
+## Branch Naming
 
 Branches being created should have the following format:
 
 <story type>/<story id>/<3-4 word story description>
 
-# Example
+## Example
 
 chore/111504508/save-the-world
 
