@@ -54,4 +54,4 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 ```feat(models): setup database models
 - add model file for the rating table
 - add model file for the average rating table
-[Delivers #166172464]```
+[Delivers #166172464]
